@@ -1,0 +1,189 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fontawesome.com/icons/facebook?f=brands&s=solid');
+:root {
+    --main_color:#1adfed;
+    --bleu:#1e0bf1;
+    --rouge:#fd0808;
+    --noir:#000;
+}
+
+* {
+    margin: 0;
+    padding: 0;  
+    font-family: "Urbanist", sans-serif;
+    border-radius: 10px;
+}
+
+.header{
+    width: 100%;
+    position: fixed;
+    left: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 100px;
+    background-color: rgb(215, 225, 250);
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+}
+
+#nav-items {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    list-style: none;
+    gap: 15px;
+
+}
+ .active a{
+    color: #000;
+    text-decoration: none;
+}
+a:hover{
+    color: #1e0bf1;
+    
+}
+
+.hero{
+    background:linear-gradient(#b7b7ef76,#efaaeb5f),url(/images/plat_hero4.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:center;
+    width: 100%;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    flex-direction:column;
+    text-align: center;
+    padding-top: 150px;
+    justify-content: center;
+    font-weight: 300px;
+    color: #ffff;
+}
+
+.hero h2{
+    font-size: 5rem;
+}
+
+.hero p{
+    font-size: 2rem;
+    font-weight: 50px;
+}
+
+.hero button {
+    border-radius: 5px;
+    padding: 5px;
+    background-color: #1e0bf1;
+    color: #ffff;
+}
+
+#menu{
+    padding-top: 20px;
+}
+.menu-section{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: rgb(215, 225, 250);
+
+}
+
+.legume {
+    border-radius: 15px;
+}
+
+.plat {
+    border-radius: 15px;
+}
+
+.dessert {
+    border-radius: 15px;
+}
+
+
+.jour{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(215, 225, 250);
+    font-size: 2rem;
+}
+
+.jour h2{
+    font-weight: 200px;
+    font-size: 5rem;
+
+}
+
+#a-propos{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    
+}
+
+.image-propos{
+    width: 500px;
+    object-fit: cover;
+    border-radius: 5px;  
+}
+
+.propos-paragraphe{
+    background-color: rgb(215, 225, 250);
+    border-bottom-left-radius: 5px;
+    border-top-left-radius: 5px;
+}
+
+.propos-paragraphe h2{
+    font-weight: 400px;
+    text-transform: capitalize;
+    font-size: 4rem;
+
+}
+
+#contact{
+    background-color: rgb(215, 225, 250);
+    padding-left: 30px;
+
+}
+
+#contact p{
+    text-transform: capitalize;
+    font-weight: 100px;
+    font-size: 2rem;
+}
+
+.contact-nous{
+    display: flex;
+    align-items: center;
+}
+
+.nav-contact {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-decoration: none;
+    list-style: none;
+}
+
+.pied-page {
+    font-size: 15px;
+    display: flex;
+    color: #000;
+    flex-direction: block;
+    align-items: center;
+}
+
+.pied-page i {
+
+    color: #061efd;
+
+}
